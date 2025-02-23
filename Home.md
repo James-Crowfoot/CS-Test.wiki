@@ -1,4 +1,4 @@
-# Welcome to the CS-Test wiki!
+# Welcome to the Computer Science Tester wiki!
 
 ***
 
