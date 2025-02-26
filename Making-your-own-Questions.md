@@ -15,5 +15,7 @@ What are 2 storage devices --> this is the **question** which will be printed ou
 
 ## CRITICAL CHANGES
 Each of these sections must be separated with a comma, and you may not use a comma for any purpose other than for separating the sections.
+
 Each of these questions that you add must be one line only. 
+
 Once Adding new questions, you must update the number at the top of the page to how many questions there are.
