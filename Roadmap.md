@@ -9,7 +9,10 @@ Here is a list of what features I wish to add and what has been completed.
 * Have more user selectable options
 * Have smarter marking
 * Make an exe file to run project
-* Make another version in HTML
+
+## Work in progress
+* Tkinter GUI
+* Exe File
 
 ## Done
 * Upload to github
